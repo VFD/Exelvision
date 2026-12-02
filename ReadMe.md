@@ -1,7 +1,8 @@
 # Exelvision Project
 
 <div style="text-align: center;">
-  <img src="assets/img/RPUFOS_Logo.png" alt="Logo RPUFOS" width="100">&nbsp;&nbsp;
+  <img src="assets/img/RPUFOS_Logo.png" alt="Logo RPUFOS" width="100">&nbsp;&nbsp;>
+  <br>
   <img src="assets/img/UnderConstruction.png" alt="Under Construction" width="100">
 </div>
 
